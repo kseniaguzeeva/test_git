@@ -1,1 +1,1 @@
-select * from sakila.actor;ййй1ssq
+select * from sakila.actor;ййй1ssqttt
