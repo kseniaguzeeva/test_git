@@ -316,25 +316,6 @@
 				"auth-model": "native"
 			}
 		},
-		"mysql8-1a058392a09-421f684febc6c083": {
-			"provider": "mysql-ee",
-			"driver": "mysql8",
-			"name": "MySQLSavedGuzeeva (1)",
-			"save-password": true,
-			"configuration": {
-				"host": "localhost",
-				"port": "3306",
-				"url": "jdbc:mysql://localhost:3306/",
-				"configurationType": "MANUAL",
-				"type": "dev",
-				"closeIdleConnection": false,
-				"config-profile": "db1",
-				"provider-properties": {
-					"@dbeaver-show-all-dbs@": "false"
-				},
-				"auth-model": "native"
-			}
-		},
 		"dynamodb-1a05ba6eeac-28a650153f15814e": {
 			"provider": "dynamodb",
 			"driver": "dynamodb",
