@@ -1,1 +1,0 @@
-SELECT * FROM test.passengerstoto WHERE age = :test2222
