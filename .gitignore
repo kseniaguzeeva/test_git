@@ -1,6 +1,3 @@
 .dbeaver/task-stats
-*.erd
-.dbeaver/credentials-config*
-*.sql
 .dbeaver/.configuration
 *.bak
