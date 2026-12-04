@@ -1,3 +1,11 @@
 .dbeaver/task-stats
+*.sql
+*.erd
+.dbeaver/credentials-config*
+.dbeaver/project-metadata.json
+.dbeaver/project-settings.json
+.dbeaver/data-sources*
+*.bm
+*.ds
 .dbeaver/.configuration
 *.bak
