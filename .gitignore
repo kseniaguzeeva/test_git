@@ -6,5 +6,6 @@
 .dbeaver/data-sources*
 *.bm
 *.ds
+*.erd
 .dbeaver/.configuration
 *.bak
